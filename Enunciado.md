@@ -32,9 +32,9 @@ Cada aplicación expone un API REST que se encuentra descrito en la documentaci�
 | Nombre | Descripción | Documentación |
 | :---   | :---- | :---- |
 | **Gestión de usuarios** | registro de usuario, verificación de identidad, gestión del perfil. | [link](https://github.com/edwin15torres/cloud_s1/wiki/Gesti%C3%B3n-de-usuarios) |
-| **Gestión de publicaciones** | creación, consulta y búsqueda de publicaciones.| [link](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-curso-202311/wiki/Gesti%C3%B3n-de-usuarios) |
-| **Gestión de ofertas** | creación, y ordenamiento de ofertas.| [link](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-curso-202311/wiki/Gesti%C3%B3n-de-usuarios) |
-| **Gestión de trayectos** | registro y consulta de trayectos.| [link](https://github.com/MISW-4301-Desarrollo-Apps-en-la-Nube/proyecto-curso-202311/wiki/Gesti%C3%B3n-de-usuarios) |
+| **Gestión de publicaciones** | creación, consulta y búsqueda de publicaciones.| [link](https://github.com/edwin15torres/cloud_s1/wiki/Gesti%C3%B3n-de-usuarios) |
+| **Gestión de ofertas** | creación, y ordenamiento de ofertas.| [link](https://github.com/edwin15torres/cloud_s1/wiki/Gesti%C3%B3n-de-usuarios) |
+| **Gestión de trayectos** | registro y consulta de trayectos.| [link](https://github.com/edwin15torres/cloud_s1/wiki/Gesti%C3%B3n-de-usuarios) |
 
 > **Nota**: Aunque estemos construyendo aplicaciones para crear y consultar publicaciones y ofertas. Estas por sí solas no cubren el alcance de los requerimientos funcionales planteados. Para cumplir con esos requerimientos, es necesario orquestar varios microservicios, algo que haremos en la segunda entrega.
 
